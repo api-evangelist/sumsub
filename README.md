@@ -72,26 +72,92 @@ Sumsub is a London-headquartered global verification platform offering an integr
 
 Everything profiled for Sumsub is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/sumsub/](https://apis.io/providers/sumsub/)** — or go straight to one of the APIs or properties below.
 
-### APIs (1)
+### APIs (41)
 
 - [Sumsub API](https://apis.io/apis/sumsub/sumsub-api/) — Sumsub's REST API provides programmatic access to a full-stack verification platform spanning identity verification (KYC), business verification (KYB), AML…
+- [Sumsub Access Token API Resource API](https://apis.io/apis/sumsub/sumsub-accesstokenapiresource-api/) — The AccessTokenApiResource API from Sumsub, for accesstokenapiresource.
+- [Sumsub Aml Case API Resource API](https://apis.io/apis/sumsub/sumsub-amlcaseapiresource-api/) — The AmlCaseApiResource API from Sumsub, for amlcaseapiresource.
+- [Sumsub Aml Case Applicant API Resource API](https://apis.io/apis/sumsub/sumsub-amlcaseapplicantapiresource-api/) — The AmlCaseApplicantApiResource API from Sumsub, for amlcaseapplicantapiresource.
+- [Sumsub Aml Resolution Rules API Agent Resource API](https://apis.io/apis/sumsub/sumsub-amlresolutionrulesapiagentresource-api/) — The AmlResolutionRulesApiAgentResource API from Sumsub, for amlresolutionrulesapiagentresource.
+- [Sumsub Applicant Action API Resource API](https://apis.io/apis/sumsub/sumsub-applicantactionapiresource-api/) — The ApplicantActionApiResource API from Sumsub, for applicantactionapiresource.
+- [Sumsub Applicant Action Resource API](https://apis.io/apis/sumsub/sumsub-applicantactionresource-api/) — The ApplicantActionResource API from Sumsub, for applicantactionresource.
+- [Sumsub Applicant Fraud Network API Resource API](https://apis.io/apis/sumsub/sumsub-applicantfraudnetworkapiresource-api/) — The ApplicantFraudNetworkApiResource API from Sumsub, for applicantfraudnetworkapiresource.
+- [Sumsub Applicant Level Resource API](https://apis.io/apis/sumsub/sumsub-applicantlevelresource-api/) — The ApplicantLevelResource API from Sumsub, for applicantlevelresource.
+- [Sumsub Applicant Notes API Resource API](https://apis.io/apis/sumsub/sumsub-applicantnotesapiresource-api/) — The ApplicantNotesApiResource API from Sumsub, for applicantnotesapiresource.
+- [Sumsub Applicant Payments API Resource API](https://apis.io/apis/sumsub/sumsub-applicantpaymentsapiresource-api/) — The ApplicantPaymentsApiResource API from Sumsub, for applicantpaymentsapiresource.
+- [Sumsub Applicant Resource API](https://apis.io/apis/sumsub/sumsub-applicantresource-api/) — The ApplicantResource API from Sumsub, for applicantresource.
+- [Sumsub Applicant Tag Resource API](https://apis.io/apis/sumsub/sumsub-applicanttagresource-api/) — The ApplicantTagResource API from Sumsub, for applicanttagresource.
+- [Sumsub Applicant Workflow API Agent Resource API](https://apis.io/apis/sumsub/sumsub-applicantworkflowapiagentresource-api/) — The ApplicantWorkflowApiAgentResource API from Sumsub, for applicantworkflowapiagentresource.
+- [Sumsub Audit Trail Event API Resource API](https://apis.io/apis/sumsub/sumsub-audittraileventapiresource-api/) — The AuditTrailEventApiResource API from Sumsub, for audittraileventapiresource.
+- [Sumsub Audit Trail Event V2Api Resource API](https://apis.io/apis/sumsub/sumsub-audittraileventv2apiresource-api/) — The AuditTrailEventV2ApiResource API from Sumsub, for audittraileventv2apiresource.
+- [Sumsub Case API Resource API](https://apis.io/apis/sumsub/sumsub-caseapiresource-api/) — The CaseApiResource API from Sumsub, for caseapiresource.
+- [Sumsub Case Notes API Resource API](https://apis.io/apis/sumsub/sumsub-casenotesapiresource-api/) — The CaseNotesApiResource API from Sumsub, for casenotesapiresource.
+- [Sumsub Checks Resource API](https://apis.io/apis/sumsub/sumsub-checksresource-api/) — The ChecksResource API from Sumsub, for checksresource.
+- [Sumsub Client List API Agent Resource API](https://apis.io/apis/sumsub/sumsub-clientlistapiagentresource-api/) — The ClientListApiAgentResource API from Sumsub, for clientlistapiagentresource.
+- [Sumsub Client List Values API Agent Resource API](https://apis.io/apis/sumsub/sumsub-clientlistvaluesapiagentresource-api/) — The ClientListValuesApiAgentResource API from Sumsub, for clientlistvaluesapiagentresource.
+- [Sumsub Client Webhook API Resource API](https://apis.io/apis/sumsub/sumsub-clientwebhookapiresource-api/) — The ClientWebhookApiResource API from Sumsub, for clientwebhookapiresource.
+- [Sumsub Company Search Public API Resource API](https://apis.io/apis/sumsub/sumsub-companysearchpublicapiresource-api/) — The CompanySearchPublicApiResource API from Sumsub, for companysearchpublicapiresource.
+- [Sumsub Crypto Resource API](https://apis.io/apis/sumsub/sumsub-cryptoresource-api/) — The CryptoResource API from Sumsub, for cryptoresource.
+- [Sumsub External Service Status API Resource API](https://apis.io/apis/sumsub/sumsub-externalservicestatusapiresource-api/) — The ExternalServiceStatusApiResource API from Sumsub, for externalservicestatusapiresource.
+- [Sumsub Kyt Currency API Resource API](https://apis.io/apis/sumsub/sumsub-kytcurrencyapiresource-api/) — The KytCurrencyApiResource API from Sumsub, for kytcurrencyapiresource.
+- [Sumsub Kyt Misc Resource API](https://apis.io/apis/sumsub/sumsub-kytmiscresource-api/) — The KytMiscResource API from Sumsub, for kytmiscresource.
+- [Sumsub Kyt Txn Applicant API Resource API](https://apis.io/apis/sumsub/sumsub-kyttxnapplicantapiresource-api/) — The KytTxnApplicantApiResource API from Sumsub, for kyttxnapplicantapiresource.
+- [Sumsub Kyt Txn Resource API](https://apis.io/apis/sumsub/sumsub-kyttxnresource-api/) — The KytTxnResource API from Sumsub, for kyttxnresource.
+- [Sumsub Moderation State Resource API](https://apis.io/apis/sumsub/sumsub-moderationstateresource-api/) — The ModerationStateResource API from Sumsub, for moderationstateresource.
+- [Sumsub Questionnaire Definition API Resource API](https://apis.io/apis/sumsub/sumsub-questionnairedefinitionapiresource-api/) — The QuestionnaireDefinitionApiResource API from Sumsub, for questionnairedefinitionapiresource.
+- [Sumsub Reusable Identity API Resource API](https://apis.io/apis/sumsub/sumsub-reusableidentityapiresource-api/) — The ReusableIdentityApiResource API from Sumsub, for reusableidentityapiresource.
+- [Sumsub SDK Integration Resource API](https://apis.io/apis/sumsub/sumsub-sdkintegrationresource-api/) — The SdkIntegrationResource API from Sumsub, for sdkintegrationresource.
+- [Sumsub Tr API Resource API](https://apis.io/apis/sumsub/sumsub-trapiresource-api/) — The TrApiResource API from Sumsub, for trapiresource.
+- [Sumsub Tr Resource API](https://apis.io/apis/sumsub/sumsub-trresource-api/) — The TrResource API from Sumsub, for trresource.
+- [Sumsub Vasp API Resource API](https://apis.io/apis/sumsub/sumsub-vaspapiresource-api/) — The VaspApiResource API from Sumsub, for vaspapiresource.
+- [Sumsub Vasp Resource API](https://apis.io/apis/sumsub/sumsub-vaspresource-api/) — The VaspResource API from Sumsub, for vaspresource.
+- [Sumsub Video Ident API Resource API](https://apis.io/apis/sumsub/sumsub-videoidentapiresource-api/) — The VideoIdentApiResource API from Sumsub, for videoidentapiresource.
+- [Sumsub Wallet Address Resource API](https://apis.io/apis/sumsub/sumsub-walletaddressresource-api/) — The WalletAddressResource API from Sumsub, for walletaddressresource.
+- [Sumsub Wallet Attribution Standalone API Resource API](https://apis.io/apis/sumsub/sumsub-walletattributionstandaloneapiresource-api/) — The WalletAttributionStandaloneApiResource API from Sumsub, for walletattributionstandaloneapiresource.
+- [Sumsub Websdk Domain API Resource API](https://apis.io/apis/sumsub/sumsub-websdkdomainapiresource-api/) — The WebsdkDomainApiResource API from Sumsub, for websdkdomainapiresource.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### Security (2)
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Sumsub Webhooks](https://apis.io/asyncapis/sumsub/sumsub-webhooks/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Sumsub Agentic Access](https://apis.io/agentic-access/sumsub/sumsub-agentic-access/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Sumsub Context](https://apis.io/jsonld/sumsub/sumsub-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Sumsub API Rules](https://apis.io/rules/sumsub/sumsub-rules/)
+
+#### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
+- [Sumsub Authentication](https://apis.io/security/sumsub/sumsub-authentication/)
 - [Sumsub Domain Security](https://apis.io/security/sumsub/sumsub-domain-security/)
 - [Sumsub Vulnerability Disclosure](https://apis.io/security/sumsub/sumsub-vulnerability-disclosure/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
 - [Sumsub Plans Pricing](https://apis.io/plans/sumsub/sumsub-plans-pricing/)
+- [Sumsub Price Estimates](https://apis.io/plans/sumsub/sumsub-price-estimates/)
 
 #### Rate limits (1)
 
@@ -125,18 +191,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 42.1** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 47.3** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
+| Discoverability | 73.2 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 63.2 |
+| Operational transparency | 57.1 |
 | Developer ergonomics | 76.2 |
-| Access clarity | 52.6 |
+| Access clarity | 78.7 |
 
-**Agent readiness 7.0** — agent-aware
+**Agent readiness 4.0** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -149,7 +215,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | — |
 | OpenAPI Examples | — |
 | Rate Limit Signal | derived (partial credit) |
-| Event Surface Described | unknown |
+| Event Surface Described | documented (partial credit) |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -161,6 +227,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 25.5** — Horizontal (data, software, accessibility, platform)
 
