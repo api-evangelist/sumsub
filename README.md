@@ -132,6 +132,37 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Sumsub Agentic Access](https://apis.io/agentic-access/sumsub/sumsub-agentic-access/)
 
+#### JSON Schema (56)
+
+The data models the API reads and writes.
+
+- [AccessTokenCreationDto](https://apis.io/schemas/sumsub/sumsub-access-token-creation-dto/)
+- [AmlRulePublicDto](https://apis.io/schemas/sumsub/sumsub-aml-rule-public-dto/)
+- [Applicant](https://apis.io/schemas/sumsub/sumsub-applicant/)
+- [ApplicantAction](https://apis.io/schemas/sumsub/sumsub-applicant-action/)
+- [ApplicantCompanyInfo](https://apis.io/schemas/sumsub/sumsub-applicant-company-info/)
+- [ApplicantCompanyInfoPatchDto](https://apis.io/schemas/sumsub/sumsub-applicant-company-info-patch-dto/)
+- [ApplicantInfo](https://apis.io/schemas/sumsub/sumsub-applicant-info/)
+- [ApplicantLevelCreateRequest](https://apis.io/schemas/sumsub/sumsub-applicant-level-create-request/)
+- [ApplicantLevelUpdateRequest](https://apis.io/schemas/sumsub/sumsub-applicant-level-update-request/)
+- [ApplicantNoteCreateDto](https://apis.io/schemas/sumsub/sumsub-applicant-note-create-dto/)
+- [ApplicantNoteDeleteAttachmentDto](https://apis.io/schemas/sumsub/sumsub-applicant-note-delete-attachment-dto/)
+- [ApplicantNoteDeleteDto](https://apis.io/schemas/sumsub/sumsub-applicant-note-delete-dto/)
+- [ApplicantNoteDownloadAttachmentDto](https://apis.io/schemas/sumsub/sumsub-applicant-note-download-attachment-dto/)
+- [ApplicantNoteUpdateDto](https://apis.io/schemas/sumsub/sumsub-applicant-note-update-dto/)
+- [ApplicantPublicDto](https://apis.io/schemas/sumsub/sumsub-applicant-public-dto/)
+- [BehaviorTokenCreationData](https://apis.io/schemas/sumsub/sumsub-behavior-token-creation-data/)
+- [CaseNoteCreateDto](https://apis.io/schemas/sumsub/sumsub-case-note-create-dto/)
+- [CompanyBeneficiary](https://apis.io/schemas/sumsub/sumsub-company-beneficiary/)
+- [CompanyFetchRequestPublicApiDto](https://apis.io/schemas/sumsub/sumsub-company-fetch-request-public-api-dto/)
+- [CompanySearchRequestPublicApiDto](https://apis.io/schemas/sumsub/sumsub-company-search-request-public-api-dto/)
+- [CreateClientListDto](https://apis.io/schemas/sumsub/sumsub-create-client-list-dto/)
+- [CreateClientListValueDto](https://apis.io/schemas/sumsub/sumsub-create-client-list-value-dto/)
+- [CreateDraftRevisionDto](https://apis.io/schemas/sumsub/sumsub-create-draft-revision-dto/)
+- [FileUploadFormApplicantIdDoc](https://apis.io/schemas/sumsub/sumsub-file-upload-form-applicant-id-doc/)
+- [FileUploadFormApplicantNoteUploadAttachmentDto](https://apis.io/schemas/sumsub/sumsub-file-upload-form-applicant-note-upload-attachment-dto/)
+- …and 31 more published on APIs.io
+
 #### JSON-LD (1)
 
 Linked-data contexts for the provider's vocabulary.
